@@ -1,0 +1,6 @@
+public class OrderService {
+    public static void main(String[] args) {
+        System.out.println("🍽️ Welcome to QuickBite!");
+        System.out.println("Your favorite meals, delivered fast and fresh.");
+    }
+}
